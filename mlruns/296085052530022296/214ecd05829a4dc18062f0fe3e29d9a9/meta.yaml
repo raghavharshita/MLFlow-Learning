@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/296085052530022296/214ecd05829a4dc18062f0fe3e29d9a9/artifacts
+end_time: 1757153796161
+entry_point_name: ''
+experiment_id: '296085052530022296'
+lifecycle_stage: active
+run_id: 214ecd05829a4dc18062f0fe3e29d9a9
+run_name: enthused-toad-147
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757153795700
+status: 4
+tags: []
+user_id: rhars

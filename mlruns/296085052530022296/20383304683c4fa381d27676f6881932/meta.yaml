@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/296085052530022296/20383304683c4fa381d27676f6881932/artifacts
+end_time: 1757151003398
+entry_point_name: ''
+experiment_id: '296085052530022296'
+lifecycle_stage: active
+run_id: 20383304683c4fa381d27676f6881932
+run_name: useful-pig-368
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757150996980
+status: 3
+tags: []
+user_id: rhars

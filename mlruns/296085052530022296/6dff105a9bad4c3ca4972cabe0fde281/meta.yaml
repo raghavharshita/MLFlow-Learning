@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/296085052530022296/6dff105a9bad4c3ca4972cabe0fde281/artifacts
+end_time: 1757153831689
+entry_point_name: ''
+experiment_id: '296085052530022296'
+lifecycle_stage: active
+run_id: 6dff105a9bad4c3ca4972cabe0fde281
+run_name: ambitious-seal-755
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757153826926
+status: 3
+tags: []
+user_id: rhars

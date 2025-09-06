@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/296085052530022296/8a1f60f9a8374c9aabbd4f7bbdf7f6b4/artifacts
+end_time: 1757155433415
+entry_point_name: ''
+experiment_id: '296085052530022296'
+lifecycle_stage: active
+run_id: 8a1f60f9a8374c9aabbd4f7bbdf7f6b4
+run_name: skittish-cod-310
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757155428429
+status: 3
+tags: []
+user_id: rhars
